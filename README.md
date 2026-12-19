@@ -11,7 +11,7 @@ An ad-free sudoku game for phones, built as a single HTML file with no dependenc
 - **What if mode.** Test a guess: trial numbers show in purple and aren't checked or counted, contradictions (repeats, squares with no notes left) are flagged, and turning it off restores the board exactly.
 - **No game over.** Mistakes are counted, there's no limit, and you can always undo.
 - **Scoring** based on difficulty and time, with penalties for mistakes, and a top 10 list.
-- **Arcade celebrations:** a short pixel-art fighter animation when you finish a number, row, column or box. Tap to skip; the timer pauses while it plays.
+- **Arcade celebrations:** a short pixel-art fighter animation (power-up, energy beam, needle beam, spinning disc or ground smash) when you finish a number, row, column or box, and a giant sky orb when you finish the puzzle. Tap to skip; the timer pauses while it plays.
 - Okabe–Ito colour-blind-safe palette, light and dark mode.
 
 ## Files
